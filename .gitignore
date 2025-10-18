@@ -1,0 +1,26 @@
+# Віртуальне середовище
+venv/
+bin/
+lib/
+Lib/
+include/
+pyvenv.cfg
+
+# Кеш та компіляція
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+
+# Логи та бази
+*.log
+*.sqlite3
+*.db
+
+# Інше
+.DS_Store
+.env
